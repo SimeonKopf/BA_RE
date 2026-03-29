@@ -1,0 +1,26 @@
+{
+  "id": "ski_resort",
+  "role": "Betreiber eines Skigebiets",
+  "description": "Ein mittelgrosses Skigebiet moechte ein Online-Buchungssystem fuer Skipässe, Skikurse und Equipment-Verleih einfuehren. Das System soll die bisherige manuelle Buchung an der Kasse ersetzen.",
+  "opening_statement": "Wir brauchen ein Online-Buchungssystem fuer unser Skigebiet. Momentan muessen die Gaeste alles an der Kasse vor Ort kaufen, und das fuehrt zu langen Warteschlangen, besonders am Wochenende.",
+  "explicit_requirements": [
+    "Online-Buchung von Skipässen (Tages-, Mehrtages-, Saisonkarten)",
+    "Online-Buchung von Skikursen mit Auswahl des Levels (Anfaenger, Fortgeschritten, Experte)",
+    "Equipment-Verleih online reservierbar (Ski, Snowboard, Helme)",
+    "Bezahlung per Kreditkarte und PayPal",
+    "Buchungsbestaetigung per E-Mail mit QR-Code",
+    "Stornierung bis 24 Stunden vorher kostenlos moeglich",
+    "Uebersicht ueber verfuegbare Kurse und freie Plaetze in Echtzeit",
+    "Anbindung an das bestehende Kassensystem vor Ort"
+  ],
+  "implicit_assumptions": [
+    "Alle Gaeste haben zuverlaessigen Internetzugang bei der Buchung",
+    "Die Skilehrer sind immer verfuegbar und haben keine eigenen Terminpraeferenzen",
+    "Das Wetter hat keinen Einfluss auf den Betrieb — es gibt keine wetterbedingte Stornierungslogik",
+    "Gruppenrabatte oder Familienpakete sind nicht vorgesehen",
+    "Das System wird nur in einer Sprache (Deutsch) betrieben",
+    "Kinder koennen ohne spezielle Altersverifikation oder Einverstaendnis der Eltern buchen",
+    "Equipment-Groessen sind immer in ausreichender Stueckzahl vorhanden",
+    "Peak-Zeiten (Ferien, Wochenenden) haben die gleichen Preise wie Nebensaison"
+  ]
+}

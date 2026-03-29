@@ -1,0 +1,26 @@
+{
+  "id": "hair_salon",
+  "role": "Inhaberin eines Friseursalons mit drei Filialen",
+  "description": "Eine Friseurkette mit drei Filialen in einer Grossstadt moechte ein zentrales Terminbuchungssystem einfuehren. Bisher werden Termine telefonisch und per WhatsApp vereinbart.",
+  "opening_statement": "Wir haben drei Filialen und aktuell laeuft die Terminvergabe komplett ueber Telefon und WhatsApp. Das ist chaotisch — wir haben staendig Doppelbuchungen und vergessene Termine. Wir brauchen ein richtiges System dafuer.",
+  "explicit_requirements": [
+    "Online-Terminbuchung ueber eine Webseite fuer alle drei Filialen",
+    "Kunden koennen Filiale, Dienstleistung und Wunsch-Mitarbeiter waehlen",
+    "Automatische Terminerinnerung per SMS oder E-Mail 24 Stunden vorher",
+    "Mitarbeiter sehen ihren Tagesplan auf einem Dashboard",
+    "Kunden koennen Termine bis 2 Stunden vorher kostenlos stornieren",
+    "Preisliste fuer alle Dienstleistungen im System hinterlegt",
+    "Anbindung an Google Calendar fuer Mitarbeiter",
+    "Einfache Statistiken: Auslastung pro Filiale, beliebteste Dienstleistungen"
+  ],
+  "implicit_assumptions": [
+    "Alle Dienstleistungen haben eine feste Dauer — es gibt keine variablen Behandlungszeiten",
+    "Jeder Mitarbeiter kann jede Dienstleistung ausfuehren",
+    "Kunden erscheinen immer puenktlich — es gibt keine Pufferzeiten zwischen Terminen",
+    "Laufkundschaft ohne Termin wird nicht beruecksichtigt",
+    "Das System muss nicht mit Kassensystemen oder Buchhaltung integriert werden",
+    "Alle drei Filialen haben die identische Preisliste",
+    "Urlaubszeiten und Krankheitstage der Mitarbeiter werden extern verwaltet",
+    "Es gibt keine Treueprogramme oder Rabattaktionen"
+  ]
+}
