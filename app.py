@@ -1,8 +1,9 @@
 """Counterfactual-Probing-System — Streamlit Chat-Interface (Modus 1).
 
-Startbereit mit: streamlit run app.py
-Kein Login noetig. API-Key ueber .env-Datei.
+Starten mit:
+    streamlit run app.py
 
+Kein Login noetig. API-Key ueber .env-Datei.
 Erfuellt AF5 (lauffaehiges Chat-Interface).
 """
 
@@ -134,8 +135,4 @@ def main():
         st.rerun()
 
 
-if __name__ == "__main__":
-    import subprocess
-    import sys
-
-    subprocess.run([sys.executable, "-m", "streamlit", "run", __file__])
+main()
