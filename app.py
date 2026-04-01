@@ -135,8 +135,7 @@ def main():
 
 
 if __name__ == "__main__":
+    import subprocess
     import sys
-    from streamlit.web import cli as stcli
 
-    sys.argv = ["streamlit", "run", __file__]
-    stcli.main()
+    subprocess.run([sys.executable, "-m", "streamlit", "run", __file__])
