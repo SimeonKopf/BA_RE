@@ -135,4 +135,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    from streamlit.web import cli as stcli
+
+    sys.argv = ["streamlit", "run", __file__]
+    stcli.main()
